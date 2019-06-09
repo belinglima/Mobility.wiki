@@ -20,7 +20,7 @@ Ajudar nos problemas gerados pelo intenso tráfego, como poluição, gastos púb
 
 ## Objetivos Específicos
 * Implementar cadastro de usuários e motoristas;
-* Implementar gerencialmento de jornadas;
+* Implementar gerenciamento de jornadas;
 * Implementar sistema de avaliação;
 * Implementar sistema de pontuação;
 * Implementar corridas;
