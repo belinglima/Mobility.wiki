@@ -13,12 +13,12 @@ O app city.ZEN visa auxiliar na mobilidade e nas responsabilidades civis de cada
 Ajudar nos problemas gerados pelo intenso tráfego, como poluição, gastos públicos demasiados, tempo de deslocamento e aproveitar a parceria entre comunidade e cidadão para beneficiar ambos.
 
 ## Objetivos Específicos
-Implementar cadastro de usuários e motoristas;
-Implementar gerencialmento de jornadas;
-Implementar sistema de avaliação;
-Implementar sistema de pontuação;
-Implementar corridas;
-Implementar chat.
+* Implementar cadastro de usuários e motoristas;
+* Implementar gerencialmento de jornadas;
+* Implementar sistema de avaliação;
+* Implementar sistema de pontuação;
+* Implementar corridas;
+* Implementar chat.
 
 ## Slides
 [Slides da apresentação](https://prezi.com/view/U5TailO4RoJmUDpOLMUw/)
