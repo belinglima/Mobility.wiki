@@ -1,8 +1,9 @@
+![Faculdades SENAC](https://frontin.poa.br/2017/images/patros/faculdade_senac.png)
+
 Welcome to the Mobility wiki!
 
 # Hackathon Faculdade de Tecnologia Senac Pelotas
-
-![Faculdades SENAC](https://frontin.poa.br/2017/images/patros/faculdade_senac.png)
+[Facebook](https://www.facebook.com/hackabrains/?tn-str=k*F)
 
 # city.ZEN
 Aplicativo para mobilidade urbana colaborativa
