@@ -26,7 +26,7 @@ Ajudar nos problemas gerados pelo intenso tráfego, como poluição, gastos púb
 ## Tecnologias utilizadas
 
 ### React
-![ReactJS](https://miro.medium.com/max/678/1*qUlxDdY3T-rDtJ4LhLGkEg.png)
+![ReactJS](https://secure.meetupstatic.com/photos/event/4/c/e/8/global_473959688.jpeg)
 
 O React é uma biblioteca JavaScript de código aberto para criar interfaces de usuário. É mantido pelo Facebook, Instagram e uma comunidade de desenvolvedores individuais e outras empresas.
 
