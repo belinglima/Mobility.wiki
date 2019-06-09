@@ -25,12 +25,12 @@ Ajudar nos problemas gerados pelo intenso tráfego, como poluição, gastos púb
 
 ## Tecnologias utilizadas
 
-### React
+### React - Frontend
 ![ReactJS](http://www.votc.com.vn/img/recruit/IMG_r49.png)
 
 O React é uma biblioteca JavaScript de código aberto para criar interfaces de usuário. É mantido pelo Facebook, Instagram e uma comunidade de desenvolvedores individuais e outras empresas.
 
-### Flask
+### Flask - Backend
 ![Flask](https://i2.wp.com/flask.pocoo.org/docs/0.12/_static/flask.png)
 
 Flask é um pequeno framework web escrito em Python e baseado na biblioteca WSGI Werkzeug e na biblioteca de Jinja2. Flask está disponível sob os termos da Licença BSD. Flask tem a flexibilidade da linguagem de programação Python e provê um modelo simples para desenvolvimento web.
