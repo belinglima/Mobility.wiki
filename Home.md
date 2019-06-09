@@ -1,5 +1,7 @@
 Welcome to the Mobility wiki!
 
+![Faculdades SENAC](https://frontin.poa.br/2017/images/patros/faculdade_senac.png)
+
 # city.ZEN
 Aplicativo para mobilidade urbana colaborativa
 
